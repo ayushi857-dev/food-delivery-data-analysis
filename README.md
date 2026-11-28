@@ -538,3 +538,73 @@ The project can be extended through:
 *Learning · Exploring · Analyzing · Improving*
 
 </div>
+
+
+---
+
+# 📊 Exploratory Data Analysis
+
+Exploring food delivery performance through data visualization
+and real-world business questions.
+
+## 📌 EDA Dashboard
+
+![Food Delivery EDA Dashboard](visualizations/food_delivery_eda_dashboard.png)
+
+## 🔍 Key Visualizations
+
+### 1. Traffic vs Delivery Time
+
+![Traffic Analysis](visualizations/traffic_vs_delivery_time.png)
+
+### 2. Weather vs Delivery Time
+
+![Weather Analysis](visualizations/weather_vs_delivery_time.png)
+
+### 3. Distance vs Delivery Time
+
+![Distance Analysis](visualizations/distance_vs_delivery_time.png)
+
+### 4. Correlation Heatmap
+
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
+
+## 📈 Key Findings
+
+| Analysis | Correlation |
+|---|---:|
+| Distance vs Delivery Time | -0.003 |
+| Ratings vs Delivery Time | -0.331 |
+
+## 🛠️ Tools & Technologies
+
+Python • Pandas • NumPy • Matplotlib • Seaborn • Jupyter Notebook
+## Week 3: Data Visualization and Interpretation
+
+In Week 3, I worked on visualizing the food delivery dataset to understand the factors associated with delivery time.
+
+### Visualizations Created
+
+1. Delivery Duration Distribution – Histogram showing the distribution of delivery times.
+2. Traffic Comparison – Bar chart comparing median delivery duration across traffic conditions.
+3. Weather Comparison – Bar chart comparing average delivery duration across weather conditions.
+4. Distance vs Delivery Duration – Scatter plot exploring the relationship between delivery distance and time.
+5. Vehicle Comparison – Box plot comparing delivery duration across vehicle types.
+
+### Tools and Libraries Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+### Project Files
+
+- `notebooks/03_visualization.ipynb` – Visualization notebook.
+- `visualizations/` – Exported charts and summary files.
+
+### Note
+
+The visualizations explore patterns and relationships in the dataset. They do not establish cause-and-effect relationships.
