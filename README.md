@@ -1,610 +1,394 @@
 
 <div align="center">
 
-#  FOOD DELIVERY DATA ANALYSIS
+# 🛵 DeliverIQ
+### Food Delivery Analytics & Operations Intelligence
 
-### From Raw Data to Actionable Business Insights
+**From Raw Data to Real-World Delivery Insights.**
 
-**A Practical Data Analytics Project | Python · Pandas · NumPy · Data Visualization**
+<p>
+<a href="https://github.com/ayushi857-dev/food-delivery-data-analysis"><img src="https://img.shields.io/badge/🚀_EXPLORE_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/ayushi857-dev"><img src="https://img.shields.io/badge/👩‍💻_GITHUB_PROFILE-6C63FF?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="#dashboard-features"><img src="https://img.shields.io/badge/📊_VIEW_DASHBOARD-008F72?style=for-the-badge&logo=streamlit&logoColor=white"></a>
+</p>
 
-Exploring food delivery operations through structured data cleaning, exploratory analysis, and meaningful visualizations.
-
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-<br>
-
-![Records](https://img.shields.io/badge/Dataset-45%2C584%20Records-blue?style=flat-square)
-![Features](https://img.shields.io/badge/Features-20-informational?style=flat-square)
-![Week 1](https://img.shields.io/badge/Week%201-Completed-success?style=flat-square)
-![Week 2](https://img.shields.io/badge/Week%202-EDA-orange?style=flat-square)
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square">
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+</p>
 
 </div>
 
 ---
 
-# 📌 01. Project Overview
+## 📌 About DeliverIQ
 
-Food delivery platforms operate in a dynamic environment where delivery performance can be influenced by traffic conditions, weather, distance, vehicle types, and order characteristics.
+**DeliverIQ** is an end-to-end Food Delivery Data Analytics project focused on understanding delivery operations, identifying patterns, and discovering factors that influence delivery performance.
 
-But what does the data actually reveal about these factors?
+The project follows a complete data analytics workflow, starting from raw dataset understanding and cleaning to Exploratory Data Analysis (EDA), data visualization, and interactive dashboard development.
 
-This project explores a food delivery dataset containing **45,584 records and 20 columns** to understand operational patterns, improve data quality, and investigate relationships between different variables and delivery duration.
+The objective is to transform raw food delivery data into meaningful insights that can support better operational decisions.
 
-The project follows a structured, week-by-week analytical workflow — beginning with data understanding and cleaning, followed by exploratory data analysis and visualization.
+## 🎯 Project Objectives
 
-### 🎯 Project Objectives
-
-- Understand the structure and quality of operational data.
-- Identify and handle missing values and duplicate records.
-- Standardize inconsistent date and time information.
-- Prepare a reliable dataset for further analysis.
-- Explore delivery-time distributions and patterns.
-- Investigate relationships between operational factors and delivery duration.
-- Communicate findings through clear visualizations.
-
----
-
-# 📂 02. Dataset Overview
-
-| Dataset Attribute | Details |
-|---|---|
-| Dataset Name | Food Delivery Dataset |
-| Original Records | 45,584 |
-| Total Features | 20 |
-| File Format | CSV |
-| Data Type | Structured Tabular Data |
-| Domain | Food Delivery Operations |
-| Primary Tools | Python, Pandas, NumPy |
-
-### Key Dataset Features
-
-The dataset contains information about:
-
-- Delivery personnel age and ratings
-- Restaurant and delivery location coordinates
-- Order dates and timings
-- Weather conditions
-- Road traffic density
-- Vehicle conditions and types
-- Order categories
-- Festival information
-- Delivery duration
+- 🧹 Understand and clean real-world food delivery data.
+- 🔍 Perform detailed Exploratory Data Analysis.
+- 📊 Visualize delivery time distributions and patterns.
+- 🚦 Analyze the impact of traffic conditions.
+- 🌦️ Explore weather-related delivery patterns.
+- 🛵 Compare delivery performance across vehicle types.
+- ⭐ Explore customer ratings and rider-related factors.
+- 📈 Develop an interactive Streamlit analytics dashboard.
+- 🤖 Explore Machine Learning possibilities for future delivery-time prediction.
 
 ---
 
-# 🚀 03. Project Journey
+# 📅 PROJECT JOURNEY — WEEK 1 TO WEEK 4
 
-## ✅ WEEK 01 — Data Understanding & Cleaning
+## 🟣 WEEK 1 — Data Understanding & Cleaning
 
-<sub>PHASE 01 · DATA PREPARATION</sub>
+**Goal:** Understand the dataset and prepare reliable data for analysis.
 
-**Objective:** Transform raw delivery records into a structured and analysis-ready dataset.
+### Work Completed
 
-### 3.1 Data Understanding
+- Inspected dataset dimensions and structure.
+- Analyzed column names and data types.
+- Checked missing values.
+- Checked duplicate records.
+- Identified data quality issues.
+- Documented cleaning decisions and assumptions.
+- Exported the cleaned dataset.
 
-- Loaded and inspected the original CSV dataset.
-- Examined dataset dimensions, column names, and data types.
-- Generated descriptive statistical summaries.
-- Explored numerical and categorical variables.
-- Reviewed the structure and quality of the available data.
+### Dataset Overview
 
-### 3.2 Data Quality Assessment
-
-Systematic checks were performed to identify:
-
-- Missing values across columns.
-- Duplicate records.
-- Unusual numerical observations.
-- Inconsistent categorical values.
-- Date and time formatting issues.
-
-### 3.3 Data Cleaning Operations
-
-| Data Quality Issue | Cleaning Approach |
-|---|---|
-| Missing delivery age | Median imputation |
-| Missing delivery ratings | Median imputation |
-| Missing delivery count | Median imputation |
-| Selected missing categorical values | Replaced with `Unknown` |
-| Decimal-based time values | Converted to HH:MM format |
-| Selected pickup times beyond midnight | Normalized to next-day clock time |
-| Missing order times | Retained without guessing |
-
-Unusual numerical observations were inspected and retained where their meaning could not be established reliably from the available documentation.
-
-### 3.4 Cleaning Results
-
-| Metric | Result |
+| Metric | Value |
 |---|---:|
-| Original Records | 45,584 |
-| Cleaned Records | 45,584 |
-| Total Columns | 20 |
-| Rows Removed | 0 |
+| Original Rows | 45,584 |
+| Original Columns | 20 |
 | Duplicate Rows | 0 |
-| Cleaning Log Entries | 16 |
-| Remaining Missing Values | 1,731 |
+| Remaining Missing Values | 1,731 in `Time_Orderd` |
 
-### Important Data Quality Decision
+### Week 1 Learning
 
-The remaining 1,731 missing values belong to the `Time_Orderd` column.
-
-These values were intentionally retained because their actual order times could not be reliably determined. This avoids introducing unsupported assumptions into the dataset.
-
-### 3.5 Validation & Export
-
-- Compared original and cleaned dataset dimensions.
-- Verified duplicate records after cleaning.
-- Reviewed remaining missing values.
-- Exported the cleaned dataset as a CSV file.
-- Reloaded the exported file to validate its structure.
-- Maintained a separate cleaning log.
-
-### Week 1 Deliverables
-
-- Data understanding and cleaning notebook
+- Data inspection
 - Data quality assessment
-- Cleaned food delivery dataset
-- Cleaning log
-- Validation and export verification
-
-📓 **Notebook:** `notebooks/01_data_understanding_and_cleaning.ipynb`
-
-📁 **Cleaned Dataset:** `data/processed/cleaned_food_delivery.csv`
-
-📄 **Cleaning Log:** `docs/cleaning_log.csv`
+- Missing-value analysis
+- Data cleaning
+- Data preprocessing
+- Documentation
 
 ---
 
-## 📊 WEEK 02 — Exploratory Data Analysis (EDA)
+## 🔵 WEEK 2 — Exploratory Data Analysis (EDA)
 
-<sub>PHASE 02 · EXPLORATION & VISUALIZATION</sub>
+**Goal:** Discover patterns and relationships hidden inside the food delivery dataset.
 
-**Objective:** Explore the cleaned dataset, identify patterns, and investigate factors associated with food delivery performance.
+### Analysis Performed
 
-EDA helps transform a cleaned dataset into meaningful analytical questions and visual insights.
+- Delivery time distribution.
+- Delivery time outlier analysis.
+- Traffic conditions vs delivery time.
+- Weather conditions vs delivery time.
+- Vehicle type vs delivery time.
+- Distance vs delivery time.
+- Customer ratings analysis.
+- Multiple deliveries analysis.
+- Order time and city-level patterns.
+- Correlation analysis.
 
-### 3.6 Analytical Questions
+### 📊 Week 2 Visualization Gallery
 
-- How is delivery time distributed?
-- How does road traffic relate to delivery duration?
-- Do weather conditions show differences in delivery time?
-- How does calculated delivery distance relate to delivery duration?
-- Are multiple deliveries associated with longer delivery times?
-- How do delivery ratings relate to delivery duration?
-- What patterns can be explored across cities and vehicle types?
+**1. Delivery Time Distribution**
 
----
+![Delivery Time Distribution](visualizations/delivery_time_distribution.png)
 
-# 📈 04. Visual Analytics Gallery
+**2. Delivery Time Boxplot**
 
-The following visualizations were generated from the project's cleaned dataset.
+![Delivery Time Boxplot](visualizations/delivery_time_boxplot.png)
 
-Each chart explores a different dimension of food delivery operations.
+**3. Traffic vs Delivery Time**
 
-## A. Delivery Time Analysis
+![Traffic vs Delivery Time](visualizations/traffic_vs_delivery_time.png)
 
-### 01. Delivery Time Distribution
+**4. Weather vs Delivery Time**
 
-<p align="center">
-  <a href="visualizations/delivery_time_distribution.png">
-    <img src="visualizations/delivery_time_distribution.png" width="90%" alt="Delivery Time Distribution">
-  </a>
-</p>
+![Weather vs Delivery Time](visualizations/weather_vs_delivery_time.png)
 
-<p align="center">
-  <sub>Understanding the distribution of delivery durations across orders.</sub>
-</p>
+**5. Vehicle Type vs Delivery Time**
 
-### 02. Delivery Time Boxplot
+![Vehicle vs Delivery Time](visualizations/vehicle_vs_delivery_time.png)
 
-<p align="center">
-  <a href="visualizations/delivery_time_boxplot.png">
-    <img src="visualizations/delivery_time_boxplot.png" width="85%" alt="Delivery Time Boxplot">
-  </a>
-</p>
+**6. Multiple Deliveries vs Time**
 
-<p align="center">
-  <sub>Examining the spread and potential outliers in delivery duration.</sub>
-</p>
+![Multiple Deliveries vs Time](visualizations/multiple_deliveries_vs_time.png)
 
----
+**7. Distance vs Delivery Time**
 
-## B. Operational Conditions Analysis
+![Distance vs Delivery Time](visualizations/distance_vs_delivery_time.png)
 
-### 03. Traffic Conditions vs Delivery Time
+**8. Ratings vs Delivery Time**
 
-<p align="center">
-  <a href="visualizations/traffic_vs_delivery_time.png">
-    <img src="visualizations/traffic_vs_delivery_time.png" width="90%" alt="Traffic vs Delivery Time">
-  </a>
-</p>
+![Ratings vs Delivery Time](visualizations/ratings_vs_delivery_time.png)
 
-<p align="center">
-  <sub>Comparing delivery duration across different road traffic conditions.</sub>
-</p>
+**9. Order Time vs Delivery Time**
 
-### 04. Weather Conditions vs Delivery Time
+![Order Time vs Delivery Time](visualizations/order_time_vs_delivery_time.png)
 
-<p align="center">
-  <a href="visualizations/weather_vs_delivery_time.png">
-    <img src="visualizations/weather_vs_delivery_time.png" width="90%" alt="Weather vs Delivery Time">
-  </a>
-</p>
+**10. City vs Delivery Time**
 
-<p align="center">
-  <sub>Exploring delivery-time patterns across different weather conditions.</sub>
-</p>
+![City vs Delivery Time](visualizations/city_vs_delivery_time.png)
 
-### 05. Vehicle Type vs Delivery Time
+**11. City Order Distribution**
 
-<p align="center">
-  <a href="visualizations/vehicle_vs_delivery_time.png">
-    <img src="visualizations/vehicle_vs_delivery_time.png" width="90%" alt="Vehicle vs Delivery Time">
-  </a>
-</p>
+![City Order Distribution](visualizations/city_order_distribution.png)
 
-<p align="center">
-  <sub>Comparing delivery duration across vehicle categories.</sub>
-</p>
+**12. Correlation Heatmap**
 
-### 06. Multiple Deliveries vs Delivery Time
-
-<p align="center">
-  <a href="visualizations/multiple_deliveries_vs_time.png">
-    <img src="visualizations/multiple_deliveries_vs_time.png" width="90%" alt="Multiple Deliveries vs Delivery Time">
-  </a>
-</p>
-
-<p align="center">
-  <sub>Investigating delivery-time patterns across multiple-delivery categories.</sub>
-</p>
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
 
 ---
 
-## C. Distance, Ratings & Order Timing
+## 🟠 WEEK 3 — Data Visualization & Insights
 
-### 07. Distance vs Delivery Time
+**Goal:** Convert analytical findings into clear and meaningful visual stories.
 
-<p align="center">
-  <a href="visualizations/distance_vs_delivery_time.png">
-    <img src="visualizations/distance_vs_delivery_time.png" width="90%" alt="Distance vs Delivery Time">
-  </a>
-</p>
+### Visualization Work
 
-<p align="center">
-  <sub>Investigating the relationship between calculated delivery distance and duration.</sub>
-</p>
+- Created distribution plots.
+- Compared delivery performance across categories.
+- Explored numerical relationships.
+- Analyzed correlations between numerical variables.
+- Used charts to communicate analytical findings.
+- Organized visualizations for easier interpretation.
 
-### 08. Ratings vs Delivery Time
+### Key Areas Explored
 
-<p align="center">
-  <a href="visualizations/ratings_vs_delivery_time.png">
-    <img src="visualizations/ratings_vs_delivery_time.png" width="90%" alt="Ratings vs Delivery Time">
-  </a>
-</p>
+| Area | Analysis |
+|---|---|
+| Delivery Time | Distribution and outliers |
+| Traffic | Traffic conditions and delivery time |
+| Weather | Weather categories and delivery patterns |
+| Distance | Distance and delivery duration |
+| Vehicles | Vehicle category comparisons |
+| Ratings | Customer rating patterns |
+| Cities | City-level delivery patterns |
 
-<p align="center">
-  <sub>Exploring the association between delivery ratings and delivery duration.</sub>
-</p>
 
-### 09. Order Time vs Delivery Time
+## 🟢 WEEK 4 — DeliverIQ Interactive Dashboard
 
-<p align="center">
-  <a href="visualizations/order_time_vs_delivery_time.png">
-    <img src="visualizations/order_time_vs_delivery_time.png" width="90%" alt="Order Time vs Delivery Time">
-  </a>
-</p>
+**Goal:** Build an interactive dashboard to explore food delivery operations.
 
-<p align="center">
-  <sub>Exploring how order timing relates to delivery duration.</sub>
-</p>
+# 📊 DeliverIQ Dashboard
 
----
+<div align="center">
 
-## D. City-Level Analysis
+### Actual Interactive Dashboard Screenshot
 
-### 10. City vs Delivery Time
+<img src="visualizations/deliveriq_dashboard.png" width="100%" alt="DeliverIQ Actual Streamlit Dashboard">
 
-<p align="center">
-  <a href="visualizations/city_vs_delivery_time.png">
-    <img src="visualizations/city_vs_delivery_time.png" width="90%" alt="City vs Delivery Time">
-  </a>
-</p>
+<sub>DeliverIQ — Food Delivery Analytics & Operations Intelligence</sub>
 
-<p align="center">
-  <sub>Comparing delivery-time patterns across cities.</sub>
-</p>
+</div>
 
-### 11. City-wise Order Distribution
+### Dashboard Features
 
-<p align="center">
-  <a href="visualizations/city_order_distribution.png">
-    <img src="visualizations/city_order_distribution.png" width="90%" alt="City Order Distribution">
-  </a>
-</p>
+- 📦 **Order Overview:** Total orders and delivery KPIs.
+- ⏱️ **Delivery Performance:** Average, median, fastest, and longest delivery times.
+- 📅 **Trend Analysis:** Daily, weekday, and hourly order patterns.
+- 🚦 **Traffic Analysis:** Compare delivery performance across traffic conditions.
+- 🌦️ **Weather Analysis:** Explore weather-related delivery patterns.
+- 🛵 **Vehicle Analysis:** Compare performance by vehicle type.
+- ⭐ **Customer Insights:** Ratings and rider-related analysis.
+- 🔎 **Data Explorer:** Filter, inspect, and download filtered data.
 
-<p align="center">
-  <sub>Exploring how orders are distributed across city categories.</sub>
-</p>
+### Dashboard Technologies
 
----
+- Python
+- Pandas
+- Plotly
+- Streamlit
 
-## E. Correlation Analysis
+### Run Dashboard Locally
 
-### 12. Correlation Heatmap
+```bash
+python -m streamlit run notebooks/app.py
+```
 
-<p align="center">
-  <a href="visualizations/correlation_heatmap.png">
-    <img src="visualizations/correlation_heatmap.png" width="90%" alt="Correlation Heatmap">
-  </a>
-</p>
+Open:
 
-<p align="center">
-  <sub>Visualizing relationships between numerical variables in the dataset.</sub>
-</p>
+```text
+http://localhost:8501
+```
+
+<sub>Note: Dashboard is currently available locally and has not been publicly deployed.</sub>
 
 ---
 
-# 🔎 05. Key Analytical Findings
-
-The following correlation results were obtained during the exploratory analysis.
-
-| Relationship | Correlation |
-|---|---:|
-| Distance vs Delivery Time | -0.003 |
-| Ratings vs Delivery Time | -0.331 |
-
-### What Do These Results Suggest?
-
-**Distance vs Delivery Time (-0.003)**
-
-The calculated straight-line distance has almost no linear correlation with delivery duration in this dataset.
-
-**Ratings vs Delivery Time (-0.331)**
-
-Ratings show a negative association with delivery duration. This relationship does not establish that delivery time causes a change in ratings.
-
-> **Analytical Note:** Distance was calculated using the Haversine formula from the available coordinates. It represents straight-line distance, not actual road travel distance. Correlation indicates association, not causation.
-
----
-
-### Week 2 Deliverables
-
-- Exploratory Data Analysis notebook
-- Delivery-time distribution analysis
-- Traffic and weather comparisons
-- Vehicle and multiple-delivery analysis
-- Distance and ratings analysis
-- City-wise operational analysis
-- Correlation heatmap
-- 12 visualization outputs
-
-📓 **Notebook:** `notebooks/02_exploratory_data_analysis.ipynb`
-
-📁 **Visualizations:** `visualizations/`
-
----
-
-# 🛠️ 06. Technology Stack
+## 🧰 Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core programming language |
-| Pandas | Data manipulation and analysis |
+| Python | Programming |
+| Pandas | Data manipulation and cleaning |
 | NumPy | Numerical operations |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
-| Jupyter Notebook | Interactive analysis |
+| Plotly | Interactive charts |
+| Streamlit | Dashboard development |
+| Jupyter Notebook | Data analysis |
 
 ---
 
-# 📁 07. Repository Structure
+## 🧠 Machine Learning — Future Scope
+
+The current project focuses on data analytics, EDA, visualization, and dashboard development.
+
+Future Machine Learning extensions may include:
+
+- Delivery time prediction.
+- Regression-based delivery duration estimation.
+- Traffic-aware delivery predictions.
+- Feature engineering.
+- Model evaluation and performance comparison.
+- Prediction-based operational recommendations.
+
+---
+
+## 📂 Project Structure
 
 ```text
 food-delivery-data-analysis/
 │
 ├── data/
 │   ├── raw/
-│   │   └── README.md
+│   │   └── Food delivery Dataset.csv
 │   │
 │   └── processed/
 │       └── cleaned_food_delivery.csv
 │
 ├── notebooks/
 │   ├── 01_data_understanding_and_cleaning.ipynb
-│   └── 02_exploratory_data_analysis.ipynb
-│
-├── docs/
-│   └── cleaning_log.csv
+│   ├── 02_exploratory_data_analysis.ipynb
+│   └── app.py
 │
 ├── visualizations/
-│   ├── city_order_distribution.png
-│   ├── city_vs_delivery_time.png
-│   ├── correlation_heatmap.png
-│   ├── delivery_time_boxplot.png
+│   ├── deliveriq_dashboard.png
+│   ├── deliveriq_dashboard_preview.png
 │   ├── delivery_time_distribution.png
-│   ├── distance_vs_delivery_time.png
-│   ├── multiple_deliveries_vs_time.png
-│   ├── order_time_vs_delivery_time.png
-│   ├── ratings_vs_delivery_time.png
+│   ├── delivery_time_boxplot.png
 │   ├── traffic_vs_delivery_time.png
+│   ├── weather_vs_delivery_time.png
 │   ├── vehicle_vs_delivery_time.png
-│   └── weather_vs_delivery_time.png
+│   ├── multiple_deliveries_vs_time.png
+│   ├── distance_vs_delivery_time.png
+│   ├── ratings_vs_delivery_time.png
+│   ├── order_time_vs_delivery_time.png
+│   ├── city_vs_delivery_time.png
+│   ├── city_order_distribution.png
+│   └── correlation_heatmap.png
 │
-├── README.md
-└── requirements.txt
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-# 💻 08. Installation & Setup
+## ⚙️ Installation & Setup
 
-Follow these steps to run the project locally.
-
-### Step 1 — Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/ayushi857-dev/food-delivery-data-analysis.git
 ```
 
-### Step 2 — Navigate to the Project Directory
+### 2. Navigate to Project
 
 ```bash
 cd food-delivery-data-analysis
 ```
 
-### Step 3 — Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 4 — Launch Jupyter Notebook
+### 4. Launch Dashboard
 
 ```bash
-jupyter notebook
+python -m streamlit run notebooks/app.py
 ```
 
-Start with:
+---
 
-`notebooks/01_data_understanding_and_cleaning.ipynb`
+## 📦 Requirements
 
-Then explore:
-
-`notebooks/02_exploratory_data_analysis.ipynb`
-
-### Dataset Access
-
-To execute the notebooks from scratch, place the original dataset at:
-
-`data/raw/Food delivery Dataset.csv`
-
-Refer to `data/raw/README.md` for dataset access instructions.
+```text
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+statsmodels
+jupyter
+```
 
 ---
 
-# 📚 09. Learning Outcomes
+## 💡 Key Learning Outcomes
 
-Through this project, I developed practical experience in:
-
-- Understanding real-world structured datasets.
-- Identifying and handling data-quality issues.
-- Applying missing-value treatment techniques.
-- Using Pandas for data preparation and exploration.
-- Exploring numerical and categorical variables.
-- Creating meaningful data visualizations.
-- Interpreting correlation and statistical relationships.
-- Documenting analytical decisions.
-- Building reproducible data analysis workflows.
+- Understanding real-world datasets.
+- Data cleaning and preprocessing.
+- Handling missing values.
+- Exploratory Data Analysis.
+- Data visualization and interpretation.
+- Identifying patterns and relationships.
+- Interactive dashboard development.
+- Communicating data-driven insights.
 
 ---
 
-# 🔮 10. Future Scope
+## 🔮 Future Improvements
 
-The project can be extended through:
-
-- Deeper statistical analysis and hypothesis testing.
-- Delivery performance segmentation.
-- Identification of operational bottlenecks.
-- Interactive dashboards for business reporting.
-- Predictive modeling for delivery-time estimation.
-- Machine learning-based delivery-time prediction.
+- 🤖 Machine Learning-based delivery time prediction.
+- 📍 Location-based delivery analytics.
+- 🚦 Traffic-aware delivery recommendations.
+- ☁️ Public dashboard deployment.
+- 📊 Advanced operational analytics.
+- 📈 Real-time delivery performance monitoring.
 
 ---
 
-# 👩‍💻 11. Author
+## 👩‍💻 Author
 
 <div align="center">
 
-## Ayushi Shukla
+### Ayushi Shukla❤️
 
-**Aspiring Data Analyst | AI/ML Enthusiast**
+**Aspiring AI/ML Engineer | Data Analytics Enthusiast**
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayushi857--dev-181717?style=for-the-badge&logo=github)](https://github.com/ayushi857-dev)
+<a href="https://github.com/ayushi857-dev">
+<img src="https://img.shields.io/badge/GitHub-ayushi857--dev-181717?style=for-the-badge&logo=github">
+</a>
 
-[View Project Repository](https://github.com/ayushi857-dev/food-delivery-data-analysis)
+<br/>
 
-<br>
-
-**Built with Python, curiosity, and a data-driven mindset.**
-
-*Learning · Exploring · Analyzing · Improving*
+**If you find this project useful, don't forget to ⭐ the repository!**
 
 </div>
 
-
 ---
 
-# 📊 Exploratory Data Analysis
+<div align="center">
 
-Exploring food delivery performance through data visualization
-and real-world business questions.
+### ❤️ Built with Python, Curiosity & Data
 
-## 📌 EDA Dashboard
+**DeliverIQ — Making Delivery Data Meaningful.**
 
-![Food Delivery EDA Dashboard](visualizations/food_delivery_eda_dashboard.png)
-
-## 🔍 Key Visualizations
-
-### 1. Traffic vs Delivery Time
-
-![Traffic Analysis](visualizations/traffic_vs_delivery_time.png)
-
-### 2. Weather vs Delivery Time
-
-![Weather Analysis](visualizations/weather_vs_delivery_time.png)
-
-### 3. Distance vs Delivery Time
-
-![Distance Analysis](visualizations/distance_vs_delivery_time.png)
-
-### 4. Correlation Heatmap
-
-![Correlation Heatmap](visualizations/correlation_heatmap.png)
-
-## 📈 Key Findings
-
-| Analysis | Correlation |
-|---|---:|
-| Distance vs Delivery Time | -0.003 |
-| Ratings vs Delivery Time | -0.331 |
-
-## 🛠️ Tools & Technologies
-
-Python • Pandas • NumPy • Matplotlib • Seaborn • Jupyter Notebook
-## Week 3: Data Visualization and Interpretation
-
-In Week 3, I worked on visualizing the food delivery dataset to understand the factors associated with delivery time.
-
-### Visualizations Created
-
-1. Delivery Duration Distribution – Histogram showing the distribution of delivery times.
-2. Traffic Comparison – Bar chart comparing median delivery duration across traffic conditions.
-3. Weather Comparison – Bar chart comparing average delivery duration across weather conditions.
-4. Distance vs Delivery Duration – Scatter plot exploring the relationship between delivery distance and time.
-5. Vehicle Comparison – Box plot comparing delivery duration across vehicle types.
-
-### Tools and Libraries Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
-
-### Project Files
-
-- `notebooks/03_visualization.ipynb` – Visualization notebook.
-- `visualizations/` – Exported charts and summary files.
-
-### Note
-
-The visualizations explore patterns and relationships in the dataset. They do not establish cause-and-effect relationships.
+</div>
