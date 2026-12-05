@@ -2,25 +2,16 @@
 <div align="center">
 
 # 🛵 DeliverIQ
-### Food Delivery Analytics & Operations Intelligence
-
+### FOOD DELIVERY ANALYTICS & OPERATIONS INTELLIGENCE
 **From Raw Data to Real-World Delivery Insights.**
 
-<p>
-<a href="https://github.com/ayushi857-dev/food-delivery-data-analysis"><img src="https://img.shields.io/badge/🚀_EXPLORE_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://github.com/ayushi857-dev"><img src="https://img.shields.io/badge/👩‍💻_GITHUB_PROFILE-6C63FF?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="#dashboard-features"><img src="https://img.shields.io/badge/📊_VIEW_DASHBOARD-008F72?style=for-the-badge&logo=streamlit&logoColor=white"></a>
-</p>
+[<img src="https://img.shields.io/badge/LIVE_DASHBOARD-00A67D?style=for-the-badge&logo=streamlit&logoColor=white" />](https://deliveriq-analytics.streamlit.app/) [<img src="https://img.shields.io/badge/EXPLORE_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/ayushi857-dev/food-delivery-data-analysis) [<img src="https://img.shields.io/badge/GITHUB_PROFILE-6C63FF?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/ayushi857-dev)
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square">
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square">
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+
+[<img src="https://img.shields.io/badge/OVERVIEW-263B50?style=for-the-badge" />](#-about-deliveriq) [<img src="https://img.shields.io/badge/WEEK_1-315C72?style=for-the-badge" />](#-week-1--data-understanding--cleaning) [<img src="https://img.shields.io/badge/WEEK_2-315C72?style=for-the-badge" />](#-week-2--exploratory-data-analysis-eda) [<img src="https://img.shields.io/badge/WEEK_3-315C72?style=for-the-badge" />](#-week-3--data-visualization--insights) [<img src="https://img.shields.io/badge/WEEK_4-315C72?style=for-the-badge" />](#-week-4--deliveriq-interactive-dashboard) [<img src="https://img.shields.io/badge/TECH_STACK-6C63FF?style=for-the-badge" />](#-tech-stack)
+
+*Data Cleaning · EDA · Visualization · Interactive Dashboard*
 
 </div>
 
@@ -28,7 +19,7 @@
 
 ## 📌 About DeliverIQ
 
-**DeliverIQ** is an end-to-end Food Delivery Data Analytics project focused on understanding delivery operations, identifying patterns, and discovering factors that influence delivery performance.
+DeliverIQ is an end-to-end Food Delivery Data Analytics project focused on understanding delivery operations, identifying patterns, and discovering factors that influence delivery performance.
 
 The project follows a complete data analytics workflow, starting from raw dataset understanding and cleaning to Exploratory Data Analysis (EDA), data visualization, and interactive dashboard development.
 
@@ -36,15 +27,15 @@ The objective is to transform raw food delivery data into meaningful insights th
 
 ## 🎯 Project Objectives
 
-- 🧹 Understand and clean real-world food delivery data.
-- 🔍 Perform detailed Exploratory Data Analysis.
-- 📊 Visualize delivery time distributions and patterns.
-- 🚦 Analyze the impact of traffic conditions.
-- 🌦️ Explore weather-related delivery patterns.
-- 🛵 Compare delivery performance across vehicle types.
-- ⭐ Explore customer ratings and rider-related factors.
-- 📈 Develop an interactive Streamlit analytics dashboard.
-- 🤖 Explore Machine Learning possibilities for future delivery-time prediction.
+- Understand and clean real-world food delivery data.
+- Perform detailed Exploratory Data Analysis.
+- Visualize delivery time distributions and patterns.
+- Analyze the impact of traffic conditions.
+- Explore weather-related delivery patterns.
+- Compare delivery performance across vehicle types.
+- Explore customer ratings and rider-related factors.
+- Develop an interactive Streamlit analytics dashboard.
+- Explore Machine Learning possibilities for future delivery-time prediction.
 
 ---
 
@@ -55,7 +46,6 @@ The objective is to transform raw food delivery data into meaningful insights th
 **Goal:** Understand the dataset and prepare reliable data for analysis.
 
 ### Work Completed
-
 - Inspected dataset dimensions and structure.
 - Analyzed column names and data types.
 - Checked missing values.
@@ -67,20 +57,21 @@ The objective is to transform raw food delivery data into meaningful insights th
 ### Dataset Overview
 
 | Metric | Value |
-|---|---:|
+|:---|---:|
 | Original Rows | 45,584 |
 | Original Columns | 20 |
 | Duplicate Rows | 0 |
 | Remaining Missing Values | 1,731 in `Time_Orderd` |
 
 ### Week 1 Learning
-
 - Data inspection
 - Data quality assessment
 - Missing-value analysis
 - Data cleaning
 - Data preprocessing
 - Documentation
+
+**Notebook:** `notebooks/01_data_understanding_and_cleaning.ipynb`
 
 ---
 
@@ -89,7 +80,6 @@ The objective is to transform raw food delivery data into meaningful insights th
 **Goal:** Discover patterns and relationships hidden inside the food delivery dataset.
 
 ### Analysis Performed
-
 - Delivery time distribution.
 - Delivery time outlier analysis.
 - Traffic conditions vs delivery time.
@@ -121,7 +111,7 @@ The objective is to transform raw food delivery data into meaningful insights th
 
 **5. Vehicle Type vs Delivery Time**
 
-![Vehicle vs Delivery Time](visualizations/vehicle_vs_delivery_time.png)
+![Vehicle Type vs Delivery Time](visualizations/vehicle_vs_delivery_time.png)
 
 **6. Multiple Deliveries vs Time**
 
@@ -158,7 +148,6 @@ The objective is to transform raw food delivery data into meaningful insights th
 **Goal:** Convert analytical findings into clear and meaningful visual stories.
 
 ### Visualization Work
-
 - Created distribution plots.
 - Compared delivery performance across categories.
 - Explored numerical relationships.
@@ -169,7 +158,7 @@ The objective is to transform raw food delivery data into meaningful insights th
 ### Key Areas Explored
 
 | Area | Analysis |
-|---|---|
+|:---|:---|
 | Delivery Time | Distribution and outliers |
 | Traffic | Traffic conditions and delivery time |
 | Weather | Weather categories and delivery patterns |
@@ -178,40 +167,37 @@ The objective is to transform raw food delivery data into meaningful insights th
 | Ratings | Customer rating patterns |
 | Cities | City-level delivery patterns |
 
+---
 
 ## 🟢 WEEK 4 — DeliverIQ Interactive Dashboard
 
 **Goal:** Build an interactive dashboard to explore food delivery operations.
 
-# 📊 DeliverIQ Dashboard
+### 📊 DeliverIQ Dashboard
+
+**Actual Streamlit Dashboard Screenshot**
+
+![DeliverIQ Actual Dashboard](visualizations/deliveriq_dashboard.png)
 
 <div align="center">
 
-### Actual Interactive Dashboard Screenshot
-
-<img src="visualizations/deliveriq_dashboard.png" width="100%" alt="DeliverIQ Actual Streamlit Dashboard">
-
-<sub>DeliverIQ — Food Delivery Analytics & Operations Intelligence</sub>
+[<img src="https://img.shields.io/badge/OPEN_LIVE_DASHBOARD-00A67D?style=for-the-badge&logo=streamlit&logoColor=white" />](https://deliveriq-analytics.streamlit.app/)
 
 </div>
 
 ### Dashboard Features
 
-- 📦 **Order Overview:** Total orders and delivery KPIs.
-- ⏱️ **Delivery Performance:** Average, median, fastest, and longest delivery times.
-- 📅 **Trend Analysis:** Daily, weekday, and hourly order patterns.
-- 🚦 **Traffic Analysis:** Compare delivery performance across traffic conditions.
-- 🌦️ **Weather Analysis:** Explore weather-related delivery patterns.
-- 🛵 **Vehicle Analysis:** Compare performance by vehicle type.
-- ⭐ **Customer Insights:** Ratings and rider-related analysis.
-- 🔎 **Data Explorer:** Filter, inspect, and download filtered data.
+- **Order Overview:** Total orders and delivery KPIs.
+- **Delivery Performance:** Average, median, fastest, and longest delivery times.
+- **Trend Analysis:** Daily, weekday, and hourly order patterns.
+- **Traffic Analysis:** Compare delivery performance across traffic conditions.
+- **Weather Analysis:** Explore weather-related delivery patterns.
+- **Vehicle Analysis:** Compare performance by vehicle type.
+- **Customer Insights:** Ratings and rider-related analysis.
+- **Data Explorer:** Filter, inspect, and download filtered data.
 
 ### Dashboard Technologies
-
-- Python
-- Pandas
-- Plotly
-- Streamlit
+Python · Pandas · Plotly · Streamlit
 
 ### Run Dashboard Locally
 
@@ -219,20 +205,18 @@ The objective is to transform raw food delivery data into meaningful insights th
 python -m streamlit run notebooks/app.py
 ```
 
-Open:
+Open in browser:
 
 ```text
 http://localhost:8501
 ```
-
-<sub>Note: Dashboard is currently available locally and has not been publicly deployed.</sub>
 
 ---
 
 ## 🧰 Tech Stack
 
 | Technology | Purpose |
-|---|---|
+|:---|:---|
 | Python | Programming |
 | Pandas | Data manipulation and cleaning |
 | NumPy | Numerical operations |
@@ -356,39 +340,32 @@ jupyter
 
 ## 🔮 Future Improvements
 
-- 🤖 Machine Learning-based delivery time prediction.
-- 📍 Location-based delivery analytics.
-- 🚦 Traffic-aware delivery recommendations.
-- ☁️ Public dashboard deployment.
-- 📊 Advanced operational analytics.
-- 📈 Real-time delivery performance monitoring.
+- Machine Learning-based delivery time prediction.
+- Location-based delivery analytics.
+- Traffic-aware delivery recommendations.
+- Advanced operational analytics.
+- Real-time delivery performance monitoring.
 
 ---
 
 ## 👩‍💻 Author
 
-<div align="center">
+**Ayushi Shukla**
 
-### Ayushi Shukla❤️
+Aspiring AI/ML Engineer | Data Analytics Enthusiast
 
-**Aspiring AI/ML Engineer | Data Analytics Enthusiast**
-
-<a href="https://github.com/ayushi857-dev">
-<img src="https://img.shields.io/badge/GitHub-ayushi857--dev-181717?style=for-the-badge&logo=github">
-</a>
-
-<br/>
-
-**If you find this project useful, don't forget to ⭐ the repository!**
-
-</div>
+[<img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/ayushi857-dev)
 
 ---
 
 <div align="center">
 
-### ❤️ Built with Python, Curiosity & Data
+[<img src="https://img.shields.io/badge/TRY_DELIVERIQ_LIVE-00A67D?style=for-the-badge&logo=streamlit&logoColor=white" />](https://deliveriq-analytics.streamlit.app/)
 
-**DeliverIQ — Making Delivery Data Meaningful.**
+**If you find this project useful, don't forget to ⭐ the repository!**
+
+❤️ Built with Python, Curiosity & Data
+
+### DeliverIQ — Making Delivery Data Meaningful.
 
 </div>
